@@ -31,7 +31,7 @@ Scrum Master
 • Responsibility: Facilitate Scrum activities and help remove obstacles.
 Developer 1
 • Name: [Daniel Tenagashaw]
-• GitHub: [danieltenagashaw05_Heart]
+• GitHub: [danieltenagashaw05-Heart]
 Developer 2
 • Name: [Abel Mucheye]
 • GitHub: [abelmucheye1112-a11y]
