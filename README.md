@@ -20,25 +20,30 @@ To develop a simple and user-friendly Personal Expense Tracker that enables user
 
 Product Owner
 
-• Name: [Student 1]
-• GitHub: [GitHub username]
+• Name: [Desta H/mariam]
+• GitHub: [desta-hailemariam]
 • Responsibility: Define the Product Goal and prioritize the Product Backlog.
 
 Scrum Master
 
-• Name: [Student 2]
-• GitHub: [GitHub username]
+• Name: [Abenezer Biruk]
+• GitHub: [abenezerbiruk]
 • Responsibility: Facilitate Scrum activities and help remove obstacles.
-
+Developer 1
+• Name: [Daniel Tenagashaw]
+• GitHub: [danieltenagashaw05_Heart]
+Developer 2
+• Name: [Abel Mucheye]
+• GitHub: [abelmucheye1112-a11y]
 Development Team 1
 
-• [Student 1] – Product Owner / Developer
-• [Student 3] – Developer
+• [Desta H/mariam] – Product Owner / Developer
+• [Daniel Tenagashaw] – Developer
 
 Development Team 2
 
-• [Student 2] – Scrum Master / Developer
-• [Student 4] – Developer
+• [Abenezer Biruk] – Scrum Master / Developer
+• [Abel Mucheye] – Developer
 
 5. Main Features
 
