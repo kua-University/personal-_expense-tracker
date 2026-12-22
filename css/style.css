@@ -1,0 +1,175 @@
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #f6f8fb;
+    --surface: #fff;
+    --surface-2: #f8fafc;
+    --text: #182230;
+    --muted: #778397;
+    --line: #e8edf3;
+    --primary: #635bdb;
+    --primary-dark: #5148c7;
+    --green: #19a879;
+    --red: #e46e76;
+    --shadow: 0 8px 28px rgba(28, 39, 60, .045);
+}
+
+/* =========================================
+   2. DARK MODE VARIABLES
+========================================= */
+
+body.dark {
+    --bg: #111722;
+    --surface: #192231;
+    --surface-2: #202b3b;
+    --text: #edf2f8;
+    --muted: #9aa8ba;
+    --line: #2b3748;
+    --shadow: 0 8px 28px rgba(0, 0, 0, .12);
+}
+
+/* =========================================
+   3. GLOBAL BODY AND ELEMENT STYLES
+========================================= */
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    transition: background .2s, color .2s;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* =========================================
+   4. MAIN APPLICATION LAYOUT
+========================================= */
+
+.app-shell {
+    min-height: 100vh;
+}
+
+.main-area {
+    margin-left: 248px;
+    min-height: 100vh;
+}
+
+.content {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 33px 38px 55px;
+}
+
+/* =========================================
+   5. SIDEBAR
+========================================= */
+
+.sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: 248px;
+    background: var(--surface);
+    border-right: 1px solid var(--line);
+    padding: 27px 18px 18px;
+    display: flex;
+    flex-direction: column;
+    z-index: 10;
+}
+
+/* Brand */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    text-decoration: none;
+    color: var(--text);
+    font: 800 19px Manrope, sans-serif;
+    padding: 0 8px 43px;
+    letter-spacing: -.7px;
+}
+
+.brand-mark {
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+    background: var(--primary);
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 18px;
+}
+
+.brand-light {
+    font-weight: 500;
+    color: var(--muted);
+}
+
+/* Workspace label */
+
+.workspace-label,
+.eyebrow {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.1px;
+    color: var(--muted);
+}
+
+.workspace-label {
+    padding: 0 11px 13px;
+}
+
+/* Navigation */
+
+.main-nav {
+    display: grid;
+    gap: 6px;
+}
+
+.nav-link {
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    padding: 12px 13px;
+    border-radius: 9px;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    font-weight: 600;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: #f0efff;
+    color: var(--primary);
+}
+
+body.dark .nav-link:hover,
+body.dark .nav-link.active {
+    background: #302e52;
+    color: #b9b4ff;
+}
+
+.nav-icon {
+    font-size: 18px;
+    width: 20px;
+    text-align: center;
+}
+
+/* Sidebar bottom */
+
