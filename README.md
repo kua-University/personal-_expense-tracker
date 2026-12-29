@@ -1,7 +1,7 @@
 # Link to individual repo
 - Abel Mucheye: https://github.com/kua-University/Abel-Mucheye-repo/
 - Abenezer Biruk: https://github.com/kua-University/my-first-repo-lab1/
-- Desta Hailemariam:https://github.Kua-University/iSEC-lab-repos/
+- Desta Hailemariam:https://github.com/kua-University/iSEC-lab-repos/
   
 # Personal Expense Tracker
 
