@@ -1,7 +1,7 @@
 # Link to individual repo
 - Abel Mucheye: https://github.com/kua-University/Abel-Mucheye-repo/
   
-Personal Expense Tracker
+# Personal Expense Tracker
 
 1. Project Overview
 
