@@ -1,2 +1,2 @@
 # My First Repository
-This is the main version.
+This README was updated after resolving a merge conflict.
