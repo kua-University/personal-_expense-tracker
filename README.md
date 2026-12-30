@@ -1,83 +1,32 @@
-# Link to individual repo
-- Abel Mucheye: https://github.com/kua-University/Abel-Mucheye-repo/
-- Abenezer Biruk: https://github.com/kua-University/my-first-repo-lab1/
-- Desta Hailemariam:https://github.com/kua-University/iSEC-lab-repos/
-  
-# Personal Expense Tracker
+# Lab 3 – Mock Agile Sprint
+## Project: Personal Expense Tracker
 
-1. Project Overview
+### Project overview
+The Personal Expense Tracker is a web application that helps students and individuals record income and expenses, organize transactions, and understand their financial activity.
 
-Personal Expense Tracker is a web application designed to help students and individuals manage their personal finances by recording income, tracking expenses, organizing transactions, and monitoring their spending habits.
+### Product goal
+To build a simple and user-friendly system that allows users to record income and expenses, categorize transactions, view transaction history, and monitor their balance.
 
-This project is developed as part of the Agile Scrum Simulation Lab Assignment.
+### Target users
+- University students
+- Individuals who want to manage their personal finances
 
-2. Product Goal
+### Agile approach
+Our team will use Scrum for a short mock sprint. We will maintain a product backlog, select work for the sprint, assign tasks, review the results, and discuss improvements.
 
-To develop a simple and user-friendly Personal Expense Tracker that enables users to record income and expenses, categorize transactions, monitor their spending, and understand their financial activities through a clear dashboard.
+### Scrum roles
+- Product Owner: represents user needs and prioritizes the backlog.
+- Scrum Master: helps the team follow the Scrum process and removes obstacles.
+- Development Team: designs, builds, and tests the selected features.
 
-3. Target Users
+### Sprint goal
+Create and demonstrate the basic transaction-management features of the Personal Expense Tracker.
 
-• University students
-• Individuals who want to manage their money
-• People who want to monitor their spending habits
+### Sprint duration
+One week (proposed for this classroom simulation).
 
-4. Scrum Team Organization
-
-Product Owner
-
-• Name: [Desta H/mariam]
-• GitHub: [desta-hailemariam]
-• Responsibility: Define the Product Goal and prioritize the Product Backlog.
-
-Scrum Master
-
-• Name: [Abenezer Biruk]
-• GitHub: [abenezerbiruk]
-• Responsibility: Facilitate Scrum activities and help remove obstacles.
-Developer 1
-• Name: [Daniel Tenagashaw]
-• GitHub: [danieltenagashaw05-Heart]
-Developer 2
-• Name: [Abel Mucheye]
-• GitHub: [abelmucheye1112-a11y]
-Development Team 1
-
-• [Desta H/mariam] – Product Owner / Developer
-• [Daniel Tenagashaw] – Developer
-
-Development Team 2
-
-• [Abenezer Biruk] – Scrum Master / Developer
-• [Abel Mucheye] – Developer
-
-5. Main Features
-
-1. Add income transactions.
-2. Record expenses.
-3. View transaction history.
-4. Categorize expenses.
-5. Calculate remaining balance.
-6. Edit and delete transactions.
-7. Generate monthly spending summaries.
-
-6. Technology Stack
-
-• HTML
-• CSS
-• JavaScript
-• Git
-• GitHub
-
-7. Sprint Goal
-
-Develop the initial version of the Personal Expense Tracker with the ability to record income and expenses and display transaction information.
-
-8. Definition of Done
-
-A task is considered complete when:
-
-• Implementation is finished.
-• The feature has been tested.
-• Changes are committed and pushed.
-• A Pull Request has been reviewed.
-• Changes have been merged into the main branch.
+### Deliverables
+1. User stories and prioritized product backlog.
+2. Sprint plan with tasks and estimates.
+3. Sprint review summary.
+4. Sprint retrospective and improvement actions.
